@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<VTKFile type="Collection" version="0.1" byte_order="LittleEndian">
+<Collection>
+<DataSet timestep="0.000000000000000000e+00" group="" part="0" file="cst_static-b0000-t0000.vtu"/>
+<DataSet timestep="0.000000000000000000e+00" group="" part="0" file="cst_static-b0001-t0000.vtu"/>
+<DataSet timestep="0.000000000000000000e+00" group="" part="0" file="cst_static-b0002-t0000.vtu"/>
+<DataSet timestep="0.000000000000000000e+00" group="" part="0" file="cst_static-b0003-t0000.vtu"/>
+<DataSet timestep="0.000000000000000000e+00" group="" part="0" file="cst_static-b0004-t0000.vtu"/>
+<DataSet timestep="0.000000000000000000e+00" group="" part="0" file="cst_static-b0005-t0000.vtu"/>
+<DataSet timestep="0.000000000000000000e+00" group="" part="0" file="cst_static-b0006-t0000.vtu"/>
+<DataSet timestep="0.000000000000000000e+00" group="" part="0" file="cst_static-b0007-t0000.vtu"/>
+</Collection>
+</VTKFile>

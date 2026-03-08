@@ -1,0 +1,21 @@
+# Thesis PDF chapters
+*.pdf
+
+# Eilmer simulation output directories (regenerable)
+config/
+flow/
+grid/
+plot/
+hist/
+loads/
+solid/
+
+# Compressed simulation data
+*.gz
+
+# LibreOffice lock files
+.~lock.*
+
+# Python cache
+__pycache__/
+*.pyc

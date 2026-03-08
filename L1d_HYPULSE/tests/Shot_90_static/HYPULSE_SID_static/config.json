@@ -1,0 +1,71 @@
+{
+"config": {
+  "title": "HYPULSE_Det_Driver_Test",
+  "gas_model_files": ["lut-55-ar-high-temp.lua", "cea-lut-air-version-test.lua"],
+  "reaction_files_1": ["", ""],
+  "reaction_files_2": ["", ""],
+  "reacting": false,
+  "T_frozen": 3.000000e+02,
+  "max_time": 3.000000e-03,
+  "max_step": 100000,
+  "dt_init": 1.000000e-07,
+  "n_cfl": 1,
+  "cfl_times": [0.0],
+  "cfl_values": [0.5],
+  "cfl_count": 10,
+  "print_count": 50,
+  "x_order": 2,
+  "t_order": 2,
+  "n_dt_plot": 1,
+  "t_change": [0],
+  "dt_plot": [5e-05],
+  "dt_hist": [5e-05],
+  "hloc_n": 18,
+  "hloc_x": [13.177, 15.298, 17.514, 19.8, 22.086000000000002, 23.305000000000003, 13.244, 14.244, 15.244, 16.244, 17.244, 18.244, 19.244, 20.244, 21.244, 22.244, 23.244, 24.244],
+  "nslugs": 2,
+  "npistons": 0,
+  "nvalves": 0,
+  "ndiaphragms": 0,
+  "necs": 3
+},
+"slug_0": {
+  "label": "",
+  "gmodel_id": 0,
+  "ncells": 896,
+  "viscous_effects": 0,
+  "adiabatic": false,
+  "ecL_id": 0,
+  "ecR_id": 1,
+  "nhcells": 0,
+  "hcells": []
+},
+"slug_1": {
+  "label": "",
+  "gmodel_id": 1,
+  "ncells": 1239,
+  "viscous_effects": 0,
+  "adiabatic": false,
+  "ecL_id": 1,
+  "ecR_id": 2,
+  "nhcells": 0,
+  "hcells": []
+},
+"end_condition_0": {
+  "class": "VelocityEnd",
+  "x0": 0.000000e+00,
+  "vel": 0.000000e+00,
+  "connections": {"left-slug-id": -1, "left-slug-end-id": "R", "right-slug-id": 0, "right-slug-end-id": "L", "left-piston-id": -1, "left-piston-face-id": "R", "right-piston-id": -1, "right-piston-face-id": "L"}
+},
+"end_condition_1": {
+  "class": "GasInterface",
+  "x0": 1.224400e+01,
+  "connections": {"left-slug-id": 0, "left-slug-end-id": "R", "right-slug-id": 1, "right-slug-end-id": "L", "left-piston-id": -1, "left-piston-face-id": "R", "right-piston-id": -1, "right-piston-face-id": "L"}
+},
+"end_condition_2": {
+  "class": "VelocityEnd",
+  "x0": 2.731200e+01,
+  "vel": 0.000000e+00,
+  "connections": {"left-slug-id": 1, "left-slug-end-id": "R", "right-slug-id": -1, "right-slug-end-id": "L", "left-piston-id": -1, "left-piston-face-id": "R", "right-piston-id": -1, "right-piston-face-id": "L"}
+},
+"dummy_item": 0
+}

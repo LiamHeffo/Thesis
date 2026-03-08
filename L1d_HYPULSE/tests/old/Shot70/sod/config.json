@@ -1,0 +1,71 @@
+{
+"config": {
+  "title": "HYPULSE_Det_Driver_Test",
+  "gas_model_files": ["lut-30-ar.lua", "cea-lut-air-version-test.lua"],
+  "reaction_files_1": ["", ""],
+  "reaction_files_2": ["", ""],
+  "reacting": false,
+  "T_frozen": 3.000000e+02,
+  "max_time": 1.600000e-02,
+  "max_step": 100000,
+  "dt_init": 1.000000e-07,
+  "n_cfl": 1,
+  "cfl_times": [0.0],
+  "cfl_values": [0.5],
+  "cfl_count": 10,
+  "print_count": 50,
+  "x_order": 2,
+  "t_order": 2,
+  "n_dt_plot": 1,
+  "t_change": [0],
+  "dt_plot": [0.0001],
+  "dt_hist": [5e-05],
+  "hloc_n": 5,
+  "hloc_x": [10.5, 12.621, 14.837, 17.123, 18.422],
+  "nslugs": 2,
+  "npistons": 0,
+  "nvalves": 0,
+  "ndiaphragms": 0,
+  "necs": 3
+},
+"slug_0": {
+  "label": "",
+  "gmodel_id": 0,
+  "ncells": 200,
+  "viscous_effects": 0,
+  "adiabatic": false,
+  "ecL_id": 0,
+  "ecR_id": 1,
+  "nhcells": 0,
+  "hcells": []
+},
+"slug_1": {
+  "label": "",
+  "gmodel_id": 1,
+  "ncells": 100,
+  "viscous_effects": 0,
+  "adiabatic": false,
+  "ecL_id": 1,
+  "ecR_id": 2,
+  "nhcells": 0,
+  "hcells": []
+},
+"end_condition_0": {
+  "class": "VelocityEnd",
+  "x0": 0.000000e+00,
+  "vel": 0.000000e+00,
+  "connections": {"left-slug-id": -1, "left-slug-end-id": "R", "right-slug-id": 0, "right-slug-end-id": "L", "left-piston-id": -1, "left-piston-face-id": "R", "right-piston-id": -1, "right-piston-face-id": "L"}
+},
+"end_condition_1": {
+  "class": "GasInterface",
+  "x0": 9.804000e+00,
+  "connections": {"left-slug-id": 0, "left-slug-end-id": "R", "right-slug-id": 1, "right-slug-end-id": "L", "left-piston-id": -1, "left-piston-face-id": "R", "right-piston-id": -1, "right-piston-face-id": "L"}
+},
+"end_condition_2": {
+  "class": "VelocityEnd",
+  "x0": 1.885400e+01,
+  "vel": 0.000000e+00,
+  "connections": {"left-slug-id": 1, "left-slug-end-id": "R", "right-slug-id": -1, "right-slug-end-id": "L", "left-piston-id": -1, "left-piston-face-id": "R", "right-piston-id": -1, "right-piston-face-id": "L"}
+},
+"dummy_item": 0
+}
